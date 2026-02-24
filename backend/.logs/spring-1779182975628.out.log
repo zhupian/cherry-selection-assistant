@@ -1,0 +1,409 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.pian:selection-assistant-backend >----------------
+[INFO] Building selection-assistant-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.14:run (default-cli) > test-compile @ selection-assistant-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ selection-assistant-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ selection-assistant-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ selection-assistant-backend ---
+[INFO] skip non existing resourceDirectory D:\practise\cherry-selection-assistant\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ selection-assistant-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.5.14:run (default-cli) < test-compile @ selection-assistant-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.14:run (default-cli) @ selection-assistant-backend ---
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-buildpack-platform/3.5.14/spring-boot-buildpack-platform-3.5.14.pom
+Progress (1): 3.2 kB                    Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-buildpack-platform/3.5.14/spring-boot-buildpack-platform-3.5.14.pom (3.2 kB at 3.1 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-loader-tools/3.5.14/spring-boot-loader-tools-3.5.14.pom
+Progress (1): 2.2 kB                    Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-loader-tools/3.5.14/spring-boot-loader-tools-3.5.14.pom (2.2 kB at 965 B/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-buildpack-platform/3.5.14/spring-boot-buildpack-platform-3.5.14.jar
+Progress (1): 0.4/324 kBProgress (1): 17/324 kB Progress (1): 33/324 kBProgress (1): 50/324 kBProgress (1): 66/324 kBProgress (1): 82/324 kBProgress (1): 99/324 kBProgress (1): 115/324 kBProgress (1): 131/324 kBProgress (1): 148/324 kBProgress (1): 164/324 kBProgress (1): 181/324 kBProgress (1): 197/324 kBProgress (1): 213/324 kBProgress (1): 230/324 kBProgress (1): 246/324 kBProgress (1): 263/324 kBProgress (1): 279/324 kBProgress (1): 295/324 kBProgress (1): 312/324 kBProgress (1): 324 kB                        Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-buildpack-platform/3.5.14/spring-boot-buildpack-platform-3.5.14.jar (324 kB at 523 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-loader-tools/3.5.14/spring-boot-loader-tools-3.5.14.jar
+Progress (1): 7.2/466 kBProgress (1): 15/466 kB Progress (1): 32/466 kBProgress (1): 48/466 kBProgress (1): 64/466 kBProgress (1): 81/466 kBProgress (1): 97/466 kBProgress (1): 114/466 kBProgress (1): 130/466 kBProgress (1): 146/466 kBProgress (1): 163/466 kBProgress (1): 179/466 kBProgress (1): 196/466 kBProgress (1): 212/466 kBProgress (1): 228/466 kBProgress (1): 245/466 kBProgress (1): 261/466 kBProgress (1): 277/466 kBProgress (1): 294/466 kBProgress (1): 310/466 kBProgress (1): 327/466 kBProgress (1): 343/466 kBProgress (1): 359/466 kBProgress (1): 376/466 kBProgress (1): 392/466 kBProgress (1): 409/466 kBProgress (1): 425/466 kBProgress (1): 441/466 kBProgress (1): 458/466 kBProgress (1): 466 kB                        Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-loader-tools/3.5.14/spring-boot-loader-tools-3.5.14.jar (466 kB at 1.6 MB/s)
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-05-19T17:29:49.215+08:00  INFO 25260 --- [selection-assistant-backend] [           main] c.p.s.SelectionAssistantApplication      : Starting SelectionAssistantApplication using Java 21.0.6 with PID 25260 (D:\practise\cherry-selection-assistant\backend\target\classes started by 著片Ih in D:\practise\cherry-selection-assistant\backend)
+2026-05-19T17:29:49.218+08:00  INFO 25260 --- [selection-assistant-backend] [           main] c.p.s.SelectionAssistantApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-05-19T17:29:50.214+08:00  INFO 25260 --- [selection-assistant-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 18080 (http)
+2026-05-19T17:29:50.231+08:00  INFO 25260 --- [selection-assistant-backend] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-19T17:29:50.232+08:00  INFO 25260 --- [selection-assistant-backend] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-19T17:29:50.293+08:00  INFO 25260 --- [selection-assistant-backend] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-19T17:29:50.294+08:00  INFO 25260 --- [selection-assistant-backend] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1034 ms
+2026-05-19T17:29:50.833+08:00  INFO 25260 --- [selection-assistant-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 18080 (http) with context path '/'
+2026-05-19T17:29:50.840+08:00  INFO 25260 --- [selection-assistant-backend] [           main] c.p.s.SelectionAssistantApplication      : Started SelectionAssistantApplication in 2.086 seconds (process running for 2.413)
+2026-05-19T17:29:52.314+08:00  INFO 25260 --- [selection-assistant-backend] [io-18080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-19T17:29:52.315+08:00  INFO 25260 --- [selection-assistant-backend] [io-18080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-19T17:29:52.317+08:00  INFO 25260 --- [selection-assistant-backend] [io-18080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-19T17:29:53.010+08:00  INFO 25260 --- [selection-assistant-backend] [io-18080-exec-2] .s.a.s.LangChain4jSelectionActionService : 流式执行划词动作: actionType=TRANSLATE
+2026-05-19T17:29:54.126+08:00 ERROR 25260 --- [selection-assistant-backend] [onPool-worker-1] .s.a.s.LangChain4jSelectionActionService : 发送 SSE 事件失败: event=delta
+
+org.springframework.web.context.request.async.AsyncRequestNotUsableException: ServletOutputStream failed to flush: java.io.IOException: 你的主机中的软件中止了一个已建立的连接。
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.handleIOException(StandardServletAsyncWebRequest.java:346) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleServletOutputStream.flush(StandardServletAsyncWebRequest.java:418) ~[spring-web-6.2.18.jar:6.2.18]
+	at java.base/java.io.FilterOutputStream.flush(FilterOutputStream.java:155) ~[na:na]
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.flush(UTF8JsonGenerator.java:1205) ~[jackson-core-2.21.2.jar:2.21.2]
+	at com.fasterxml.jackson.databind.ObjectWriter.writeValue(ObjectWriter.java:1063) ~[jackson-databind-2.21.2.jar:2.21.2]
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.writeInternal(AbstractJackson2HttpMessageConverter.java:485) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.http.converter.AbstractGenericHttpMessageConverter.writeInternal(AbstractGenericHttpMessageConverter.java:133) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.http.converter.AbstractHttpMessageConverter.write(AbstractHttpMessageConverter.java:234) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitterReturnValueHandler$DefaultSseEmitterHandler.sendInternal(ResponseBodyEmitterReturnValueHandler.java:315) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitterReturnValueHandler$DefaultSseEmitterHandler.send(ResponseBodyEmitterReturnValueHandler.java:302) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.sendInternal(ResponseBodyEmitter.java:256) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.send(ResponseBodyEmitter.java:243) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.SseEmitter.send(SseEmitter.java:130) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService.sendEvent(LangChain4jSelectionActionService.java:85) ~[classes/:na]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService$1.onPartialResponse(LangChain4jSelectionActionService.java:58) ~[classes/:na]
+	at dev.langchain4j.model.chat.response.StreamingChatResponseHandler.onPartialResponse(StreamingChatResponseHandler.java:44) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.chat.StreamingChatModel$1.onPartialResponse(StreamingChatModel.java:76) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.onPartialResponse(InternalStreamingChatResponseHandlerUtils.java:62) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.handle(OpenAiStreamingChatModel.java:205) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.lambda$doChat$0(OpenAiStreamingChatModel.java:162) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.internal.StreamingRequestExecutor$2.onEvent(StreamingRequestExecutor.java:140) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.lambda$parse$0(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.ServerSentEventListenerUtils.ignoringExceptions(ServerSentEventListenerUtils.java:14) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.parse(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.jdk.JdkHttpClient.lambda$execute$0(JdkHttpClient.java:84) ~[langchain4j-http-client-jdk-1.15.0.jar:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:844) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(CompletableFuture.java:483) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[na:na]
+Caused by: org.apache.catalina.connector.ClientAbortException: java.io.IOException: 你的主机中的软件中止了一个已建立的连接。
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:302) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.connector.OutputBuffer.flush(OutputBuffer.java:264) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.connector.CoyoteOutputStream.flush(CoyoteOutputStream.java:130) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleServletOutputStream.flush(StandardServletAsyncWebRequest.java:415) ~[spring-web-6.2.18.jar:6.2.18]
+	... 33 common frames omitted
+Caused by: java.io.IOException: 你的主机中的软件中止了一个已建立的连接。
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:102) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:58) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:542) ~[na:na]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:129) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1436) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:748) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flushBlocking(SocketWrapperBase.java:714) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flush(SocketWrapperBase.java:699) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.flush(Http11OutputBuffer.java:574) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.flush(ChunkedOutputFilter.java:154) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.Http11OutputBuffer.flush(Http11OutputBuffer.java:216) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.Http11Processor.flush(Http11Processor.java:1283) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.AbstractProcessor.action(AbstractProcessor.java:408) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.Response.action(Response.java:201) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:298) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	... 36 common frames omitted
+
+2026-05-19T17:29:54.148+08:00 ERROR 25260 --- [selection-assistant-backend] [io-18080-exec-8] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] threw exception
+
+java.io.IOException: 你的主机中的软件中止了一个已建立的连接。
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:102) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:58) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:542) ~[na:na]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:129) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1436) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:748) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flushBlocking(SocketWrapperBase.java:714) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flush(SocketWrapperBase.java:699) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.flush(Http11OutputBuffer.java:574) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.flush(ChunkedOutputFilter.java:154) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.Http11OutputBuffer.flush(Http11OutputBuffer.java:216) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.Http11Processor.flush(Http11Processor.java:1283) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.AbstractProcessor.action(AbstractProcessor.java:408) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.Response.action(Response.java:201) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:298) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.connector.OutputBuffer.flush(OutputBuffer.java:264) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.connector.CoyoteOutputStream.flush(CoyoteOutputStream.java:130) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleServletOutputStream.flush(StandardServletAsyncWebRequest.java:415) ~[spring-web-6.2.18.jar:6.2.18]
+	at java.base/java.io.FilterOutputStream.flush(FilterOutputStream.java:155) ~[na:na]
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.flush(UTF8JsonGenerator.java:1205) ~[jackson-core-2.21.2.jar:2.21.2]
+	at com.fasterxml.jackson.databind.ObjectWriter.writeValue(ObjectWriter.java:1063) ~[jackson-databind-2.21.2.jar:2.21.2]
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.writeInternal(AbstractJackson2HttpMessageConverter.java:485) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.http.converter.AbstractGenericHttpMessageConverter.writeInternal(AbstractGenericHttpMessageConverter.java:133) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.http.converter.AbstractHttpMessageConverter.write(AbstractHttpMessageConverter.java:234) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitterReturnValueHandler$DefaultSseEmitterHandler.sendInternal(ResponseBodyEmitterReturnValueHandler.java:315) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitterReturnValueHandler$DefaultSseEmitterHandler.send(ResponseBodyEmitterReturnValueHandler.java:302) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.sendInternal(ResponseBodyEmitter.java:256) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.send(ResponseBodyEmitter.java:243) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.SseEmitter.send(SseEmitter.java:130) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService.sendEvent(LangChain4jSelectionActionService.java:85) ~[classes/:na]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService$1.onPartialResponse(LangChain4jSelectionActionService.java:58) ~[classes/:na]
+	at dev.langchain4j.model.chat.response.StreamingChatResponseHandler.onPartialResponse(StreamingChatResponseHandler.java:44) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.chat.StreamingChatModel$1.onPartialResponse(StreamingChatModel.java:76) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.onPartialResponse(InternalStreamingChatResponseHandlerUtils.java:62) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.handle(OpenAiStreamingChatModel.java:205) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.lambda$doChat$0(OpenAiStreamingChatModel.java:162) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.internal.StreamingRequestExecutor$2.onEvent(StreamingRequestExecutor.java:140) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.lambda$parse$0(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.ServerSentEventListenerUtils.ignoringExceptions(ServerSentEventListenerUtils.java:14) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.parse(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.jdk.JdkHttpClient.lambda$execute$0(JdkHttpClient.java:84) ~[langchain4j-http-client-jdk-1.15.0.jar:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:844) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(CompletableFuture.java:483) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[na:na]
+
+2026-05-19T17:29:54.152+08:00 ERROR 25260 --- [selection-assistant-backend] [io-18080-exec-8] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception
+
+java.io.IOException: 你的主机中的软件中止了一个已建立的连接。
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:102) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:58) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:542) ~[na:na]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:129) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1436) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:748) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flushBlocking(SocketWrapperBase.java:714) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flush(SocketWrapperBase.java:699) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.flush(Http11OutputBuffer.java:574) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.flush(ChunkedOutputFilter.java:154) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.Http11OutputBuffer.flush(Http11OutputBuffer.java:216) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.Http11Processor.flush(Http11Processor.java:1283) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.AbstractProcessor.action(AbstractProcessor.java:408) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.Response.action(Response.java:201) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:298) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.connector.OutputBuffer.flush(OutputBuffer.java:264) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.connector.CoyoteOutputStream.flush(CoyoteOutputStream.java:130) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleServletOutputStream.flush(StandardServletAsyncWebRequest.java:415) ~[spring-web-6.2.18.jar:6.2.18]
+	at java.base/java.io.FilterOutputStream.flush(FilterOutputStream.java:155) ~[na:na]
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.flush(UTF8JsonGenerator.java:1205) ~[jackson-core-2.21.2.jar:2.21.2]
+	at com.fasterxml.jackson.databind.ObjectWriter.writeValue(ObjectWriter.java:1063) ~[jackson-databind-2.21.2.jar:2.21.2]
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.writeInternal(AbstractJackson2HttpMessageConverter.java:485) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.http.converter.AbstractGenericHttpMessageConverter.writeInternal(AbstractGenericHttpMessageConverter.java:133) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.http.converter.AbstractHttpMessageConverter.write(AbstractHttpMessageConverter.java:234) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitterReturnValueHandler$DefaultSseEmitterHandler.sendInternal(ResponseBodyEmitterReturnValueHandler.java:315) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitterReturnValueHandler$DefaultSseEmitterHandler.send(ResponseBodyEmitterReturnValueHandler.java:302) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.sendInternal(ResponseBodyEmitter.java:256) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.send(ResponseBodyEmitter.java:243) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.SseEmitter.send(SseEmitter.java:130) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService.sendEvent(LangChain4jSelectionActionService.java:85) ~[classes/:na]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService$1.onPartialResponse(LangChain4jSelectionActionService.java:58) ~[classes/:na]
+	at dev.langchain4j.model.chat.response.StreamingChatResponseHandler.onPartialResponse(StreamingChatResponseHandler.java:44) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.chat.StreamingChatModel$1.onPartialResponse(StreamingChatModel.java:76) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.onPartialResponse(InternalStreamingChatResponseHandlerUtils.java:62) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.handle(OpenAiStreamingChatModel.java:205) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.lambda$doChat$0(OpenAiStreamingChatModel.java:162) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.internal.StreamingRequestExecutor$2.onEvent(StreamingRequestExecutor.java:140) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.lambda$parse$0(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.ServerSentEventListenerUtils.ignoringExceptions(ServerSentEventListenerUtils.java:14) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.parse(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.jdk.JdkHttpClient.lambda$execute$0(JdkHttpClient.java:84) ~[langchain4j-http-client-jdk-1.15.0.jar:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:844) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(CompletableFuture.java:483) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[na:na]
+
+2026-05-19T17:29:54.153+08:00 ERROR 25260 --- [selection-assistant-backend] [onPool-worker-1] .s.a.s.LangChain4jSelectionActionService : 流式执行失败
+
+java.lang.IllegalStateException: ResponseBodyEmitter has already completed with error: org.springframework.web.context.request.async.AsyncRequestNotUsableException: ServletOutputStream failed to flush: java.io.IOException: 你的主机中的软件中止了一个已建立的连接。
+	at org.springframework.util.Assert.state(Assert.java:101) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.send(ResponseBodyEmitter.java:241) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.SseEmitter.send(SseEmitter.java:130) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService.sendEvent(LangChain4jSelectionActionService.java:85) ~[classes/:na]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService$1.onPartialResponse(LangChain4jSelectionActionService.java:58) ~[classes/:na]
+	at dev.langchain4j.model.chat.response.StreamingChatResponseHandler.onPartialResponse(StreamingChatResponseHandler.java:44) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.chat.StreamingChatModel$1.onPartialResponse(StreamingChatModel.java:76) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.onPartialResponse(InternalStreamingChatResponseHandlerUtils.java:62) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.handle(OpenAiStreamingChatModel.java:205) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.lambda$doChat$0(OpenAiStreamingChatModel.java:162) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.internal.StreamingRequestExecutor$2.onEvent(StreamingRequestExecutor.java:140) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.lambda$parse$0(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.ServerSentEventListenerUtils.ignoringExceptions(ServerSentEventListenerUtils.java:14) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.parse(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.jdk.JdkHttpClient.lambda$execute$0(JdkHttpClient.java:84) ~[langchain4j-http-client-jdk-1.15.0.jar:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:844) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(CompletableFuture.java:483) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[na:na]
+
+2026-05-19T17:29:54.156+08:00  WARN 25260 --- [selection-assistant-backend] [onPool-worker-1] nternalStreamingChatResponseHandlerUtils : An exception occurred during the invocation of StreamingChatResponseHandler.onError(). This exception has been ignored.
+
+java.lang.IllegalStateException: ResponseBodyEmitter has already completed with error: org.springframework.web.context.request.async.AsyncRequestNotUsableException: ServletOutputStream failed to flush: java.io.IOException: 你的主机中的软件中止了一个已建立的连接。
+	at org.springframework.util.Assert.state(Assert.java:101) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.send(ResponseBodyEmitter.java:241) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.SseEmitter.send(SseEmitter.java:130) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService.sendEvent(LangChain4jSelectionActionService.java:85) ~[classes/:na]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService$1.onError(LangChain4jSelectionActionService.java:70) ~[classes/:na]
+	at dev.langchain4j.model.chat.StreamingChatModel$1.onError(StreamingChatModel.java:113) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.lambda$onPartialResponse$1(InternalStreamingChatResponseHandlerUtils.java:64) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.withLoggingExceptions(InternalStreamingChatResponseHandlerUtils.java:26) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.onPartialResponse(InternalStreamingChatResponseHandlerUtils.java:64) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.handle(OpenAiStreamingChatModel.java:205) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.lambda$doChat$0(OpenAiStreamingChatModel.java:162) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.internal.StreamingRequestExecutor$2.onEvent(StreamingRequestExecutor.java:140) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.lambda$parse$0(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.ServerSentEventListenerUtils.ignoringExceptions(ServerSentEventListenerUtils.java:14) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.parse(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.jdk.JdkHttpClient.lambda$execute$0(JdkHttpClient.java:84) ~[langchain4j-http-client-jdk-1.15.0.jar:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:844) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(CompletableFuture.java:483) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[na:na]
+
+2026-05-19T17:29:54.181+08:00 ERROR 25260 --- [selection-assistant-backend] [onPool-worker-1] .s.a.s.LangChain4jSelectionActionService : 流式执行失败
+
+java.lang.IllegalStateException: ResponseBodyEmitter has already completed with error: org.springframework.web.context.request.async.AsyncRequestNotUsableException: ServletOutputStream failed to flush: java.io.IOException: 你的主机中的软件中止了一个已建立的连接。
+	at org.springframework.util.Assert.state(Assert.java:101) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.send(ResponseBodyEmitter.java:241) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.SseEmitter.send(SseEmitter.java:130) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService.sendEvent(LangChain4jSelectionActionService.java:85) ~[classes/:na]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService$1.onPartialResponse(LangChain4jSelectionActionService.java:58) ~[classes/:na]
+	at dev.langchain4j.model.chat.response.StreamingChatResponseHandler.onPartialResponse(StreamingChatResponseHandler.java:44) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.chat.StreamingChatModel$1.onPartialResponse(StreamingChatModel.java:76) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.onPartialResponse(InternalStreamingChatResponseHandlerUtils.java:62) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.handle(OpenAiStreamingChatModel.java:205) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.lambda$doChat$0(OpenAiStreamingChatModel.java:162) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.internal.StreamingRequestExecutor$2.onEvent(StreamingRequestExecutor.java:140) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.lambda$parse$0(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.ServerSentEventListenerUtils.ignoringExceptions(ServerSentEventListenerUtils.java:14) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.parse(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.jdk.JdkHttpClient.lambda$execute$0(JdkHttpClient.java:84) ~[langchain4j-http-client-jdk-1.15.0.jar:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:844) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(CompletableFuture.java:483) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[na:na]
+
+2026-05-19T17:29:54.182+08:00  WARN 25260 --- [selection-assistant-backend] [onPool-worker-1] nternalStreamingChatResponseHandlerUtils : An exception occurred during the invocation of StreamingChatResponseHandler.onError(). This exception has been ignored.
+
+java.lang.IllegalStateException: ResponseBodyEmitter has already completed with error: org.springframework.web.context.request.async.AsyncRequestNotUsableException: ServletOutputStream failed to flush: java.io.IOException: 你的主机中的软件中止了一个已建立的连接。
+	at org.springframework.util.Assert.state(Assert.java:101) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.send(ResponseBodyEmitter.java:241) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.SseEmitter.send(SseEmitter.java:130) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService.sendEvent(LangChain4jSelectionActionService.java:85) ~[classes/:na]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService$1.onError(LangChain4jSelectionActionService.java:70) ~[classes/:na]
+	at dev.langchain4j.model.chat.StreamingChatModel$1.onError(StreamingChatModel.java:113) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.lambda$onPartialResponse$1(InternalStreamingChatResponseHandlerUtils.java:64) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.withLoggingExceptions(InternalStreamingChatResponseHandlerUtils.java:26) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.onPartialResponse(InternalStreamingChatResponseHandlerUtils.java:64) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.handle(OpenAiStreamingChatModel.java:205) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.lambda$doChat$0(OpenAiStreamingChatModel.java:162) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.internal.StreamingRequestExecutor$2.onEvent(StreamingRequestExecutor.java:140) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.lambda$parse$0(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.ServerSentEventListenerUtils.ignoringExceptions(ServerSentEventListenerUtils.java:14) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.DefaultServerSentEventParser.parse(DefaultServerSentEventParser.java:28) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.jdk.JdkHttpClient.lambda$execute$0(JdkHttpClient.java:84) ~[langchain4j-http-client-jdk-1.15.0.jar:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:844) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(CompletableFuture.java:483) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[na:na]
+
+2026-05-19T17:29:54.194+08:00 ERROR 25260 --- [selection-assistant-backend] [onPool-worker-1] .s.a.s.LangChain4jSelectionActionService : 流式执行失败
+
+java.lang.IllegalStateException: ResponseBodyEmitter has already completed with error: org.springframework.web.context.request.async.AsyncRequestNotUsableException: ServletOutputStream failed to flush: java.io.IOException: 你的主机中的软件中止了一个已建立的连接。
+	at org.springframework.util.Assert.state(Assert.java:101) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.send(ResponseBodyEmitter.java:241) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.SseEmitter.send(SseEmitter.java:130) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService.sendEvent(LangChain4jSelectionActionService.java:85) ~[classes/:na]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService$1.onCompleteResponse(LangChain4jSelectionActionService.java:63) ~[classes/:na]
+	at dev.langchain4j.model.chat.StreamingChatModel$1.onCompleteResponse(StreamingChatModel.java:107) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.onCompleteResponse(InternalStreamingChatResponseHandlerUtils.java:136) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.lambda$doChat$1(OpenAiStreamingChatModel.java:170) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.internal.StreamingRequestExecutor$2.onClose(StreamingRequestExecutor.java:150) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.ServerSentEventListenerUtils.ignoringExceptions(ServerSentEventListenerUtils.java:14) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.jdk.JdkHttpClient.lambda$execute$0(JdkHttpClient.java:85) ~[langchain4j-http-client-jdk-1.15.0.jar:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:844) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(CompletableFuture.java:483) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[na:na]
+
+2026-05-19T17:29:54.196+08:00  WARN 25260 --- [selection-assistant-backend] [onPool-worker-1] nternalStreamingChatResponseHandlerUtils : An exception occurred during the invocation of StreamingChatResponseHandler.onError(). This exception has been ignored.
+
+java.lang.IllegalStateException: ResponseBodyEmitter has already completed with error: org.springframework.web.context.request.async.AsyncRequestNotUsableException: ServletOutputStream failed to flush: java.io.IOException: 你的主机中的软件中止了一个已建立的连接。
+	at org.springframework.util.Assert.state(Assert.java:101) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.send(ResponseBodyEmitter.java:241) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.method.annotation.SseEmitter.send(SseEmitter.java:130) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService.sendEvent(LangChain4jSelectionActionService.java:85) ~[classes/:na]
+	at com.pian.selectionassistant.action.service.LangChain4jSelectionActionService$1.onError(LangChain4jSelectionActionService.java:70) ~[classes/:na]
+	at dev.langchain4j.model.chat.StreamingChatModel$1.onError(StreamingChatModel.java:113) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.lambda$onCompleteResponse$0(InternalStreamingChatResponseHandlerUtils.java:138) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.withLoggingExceptions(InternalStreamingChatResponseHandlerUtils.java:26) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.internal.InternalStreamingChatResponseHandlerUtils.onCompleteResponse(InternalStreamingChatResponseHandlerUtils.java:138) ~[langchain4j-core-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.OpenAiStreamingChatModel.lambda$doChat$1(OpenAiStreamingChatModel.java:170) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.model.openai.internal.StreamingRequestExecutor$2.onClose(StreamingRequestExecutor.java:150) ~[langchain4j-open-ai-1.15.0.jar:na]
+	at dev.langchain4j.http.client.sse.ServerSentEventListenerUtils.ignoringExceptions(ServerSentEventListenerUtils.java:14) ~[langchain4j-http-client-1.15.0.jar:na]
+	at dev.langchain4j.http.client.jdk.JdkHttpClient.lambda$execute$0(JdkHttpClient.java:85) ~[langchain4j-http-client-jdk-1.15.0.jar:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:844) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(CompletableFuture.java:483) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806) ~[na:na]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[na:na]
+
