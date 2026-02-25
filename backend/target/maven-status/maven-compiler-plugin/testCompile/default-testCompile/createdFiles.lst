@@ -1,4 +1,0 @@
-com\pian\selectionassistant\action\prompt\ActionPromptFactoryTest.class
-com\pian\selectionassistant\SelectionAssistantApplicationTests.class
-com\pian\selectionassistant\action\controller\SelectionActionControllerTest.class
-com\pian\selectionassistant\action\service\LangChain4jSelectionActionServiceTest.class

@@ -26,5 +26,12 @@ pnpm-debug.log*
 *.sln
 *.sw?
 
+# Maven build output
+backend/target/
+backend/.logs/
+
+# Claude Code local settings
+.claude/
+
 tools/fake-commits.sh
 tools/fake-all-commits.sh
